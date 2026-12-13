@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Экзотические фрукты — документация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #2e7d4f;
+    }
+    .sidebar-toggle {
+      background-color: var(--theme-color);
+    }
+    img {
+      border-radius: 10px;
+      max-width: 100%;
+    }
+    @media screen and (max-width: 600px) {
+      html, body { overflow-x: hidden; }
+      body .content { left: 0 !important; }
+      .sidebar { left: -300px !important; }
+      .markdown-section {
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 1em 14px;
+        font-size: 15px;
+      }
+      .markdown-section * { box-sizing: border-box; }
+      .markdown-section h1 { font-size: 1.7rem; }
+      .markdown-section h2 { font-size: 1.35rem; }
+      .markdown-section table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+      .markdown-section img {
+        width: 100%;
+      }
+      .markdown-section blockquote {
+        padding-left: 12px;
+        margin-left: 0;
+      }
+      /* в мобильном приложении своя навигация, кнопка меню docsify не нужна */
+      .sidebar-toggle { display: none !important; }
+      body .content { padding-bottom: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">Загрузка документации…</div>
+
+  <script>
+    window.$docsify = {
+      name: 'Экзотические фрукты',
+      repo: '',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      maxLevel: 3,
+      homepage: 'README.md',
+      basePath: './',
+      auto2top: true,
+      search: {
+        placeholder: 'Поиск по документации',
+        noData: 'Ничего не найдено'
+      }
+    };
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+</body>
+</html>
+
+
+
+
